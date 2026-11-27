@@ -1,0 +1,1002 @@
+line,type,gold,mT5,ours (A)
+0,replace,Ìbàdàn,Ibojàn,Ìbàdàn
+2,replace,Cítì,Bitì,Citi
+3,replace,Moi.,Moro.,Moi.
+5,replace,Bauchi.,Bábélì.,Bauchi.
+6,replace,ìkẹtàdíláàádọ́ta,ìkẹtàléláàádọ́ta,ìkẹtadíláàádọ́ta
+7,replace,NARTO,Nasset,NARTO
+10,replace,Sherman,S Harbor,Sherman
+22,replace,gbíngbin-ohun-ọ̀gbìn-nínú-omi,gbígbin-ohun-ọ̀gbìn-nínú-omi,gbingbin-ohun-ọ̀gbìn-nínú-omi
+25,replace,gbọ̀gàn,gbọ̀ngàn,gbógan
+25,replace,Kòrónà,Koro,Koronà
+25,replace,nípìnínlẹ̀,nípìnnilẹ̀,nípíninlé
+27,replace,Purwo Nugroho,Parrot Nugooro,Purwo Nugroho
+31,replace,arédùmarè,adódùmarè,àrédùmàrè
+40,replace,arawa.,ràwà.,aráwa.
+44,replace,"Kòrónà,","Kọ́ńtà,","Kòrona,"
+47,replace,"Nàìjíríà,(Petroleum Products Pricing Regulatory","Nàíjíríà, (Petroleum Oil Dividingeniatory","Nàíjíríà,(Petroleum Products Pricing Regulatory"
+47,replace,Abdulkadir,Abdulkare,Abdulkadir
+51,replace,ìmúdiyíyọ̀,ìmúdíyọ,ìmúdiyíyọ́
+56,replace,olùs̩e-ohun-títà,olùṣe-ohun-tiwa,olùse-ohun-títà
+61,replace,ìtako,ìtẹkọ̀,ìtakò
+62,replace,ọ̀kẹ́méjìdínláàádọ́dalélẹ́gbààrúnlélárúndínláàádọ́ta,òkèmejìdínláàádọ́dálẹ́lẹ́gbàárùnléláàádọ́ta,ọ̀kẹ́méjìdínláàádọ́dálélẹ́gbàárúnlélárùndínláàádọ́ta
+65,replace,Shuaibu Nuhu,Shua Buhu Buhu,Shuaibu Nuhu
+71,replace,ajẹ̀ṣẹ́,àjọṣe,ajẹṣe
+71,replace,sẹ́ńtúri!,ṣẹnurí!,ṣeńturí!
+72,replace,kòrónà,kóra,kọ̀rọ̀ná
+80,replace,ketí,kẹ̀kì,kétí
+83,replace,VPN,WiFi,VPN
+83,replace,VPN,Putin,VPN
+85,replace,ìgbàlódé.”,ì,ìgbàlódé.”
+86,replace,VPN,Putin,VPN
+91,replace,Batshuayi,BaTHUayi,Batshuayí
+92,replace,bàbujá,bùbùjà,bábújá
+95,replace,NIBUCAA,NIBCAA,NIBUCAÀ
+98,replace,Rigasa,Rigosa,Rigasa
+102,replace,Afghan,Afghanistan,Afghan
+102,replace,Taliban.,Tahiti.,Taliban.
+105,replace,Sarri,Sevili,Sarri
+107,replace,Mákindé,Mákindde,Makinde
+107,replace,Nàí̀íríà,Nàíjíríà,Nàìíríà
+108,replace,wararo lórí,wár,wárárọ lórí
+110,replace,"Bauchi, Gombe","olubi, Gbọ̀ngẹ","Bauchi, Gombe"
+111,replace,Àdìó,Abio,Adíò
+119,replace,kòrónà,kóńkó,kọ́rọ̀nà
+119,replace,ní Bauchi,nibacheri,ní Bauchi
+121,replace,Globo,Globe,Globo
+125,replace,foods,food,foods
+126,replace,Kompany,• Batany,Kompany
+130,replace,BG:,BÍG:,BG:
+132,replace,BG:,BÍG:,BG:
+138,replace,Oparanozie,Ọ̀pàrọ̀kọ̀rẹ̀,Óparanozie
+139,replace,(VPN),(CCTV),(VPN)
+143,replace,"ráńpẹ́,tó",ráń,"ranpé,tó"
+148,replace,"Afghan,","Afghanistan,","Afghan,"
+148,replace,Afghan,Afghanistan,Afghan
+153,replace,amújótó,àmójútó,àmújọtó
+155,replace,Sukabumi.,Sukabakí.,Sukabumi.
+161,replace,ọ́físìì,ọpọ́síì,òfìsíi
+163,replace,ìmúlára,ìmúra,ìmúlára
+165,replace,míràn.,mìíràn.,míràn.
+166,replace,ilẹ̀-europe,ilẹ̀-èdè,ilé-euròpé
+172,replace,Olúkolú,Olukulu,Olúkọ́lú
+175,delete,àti ẹni tí ipò,,àti ẹni tí ípọ̀
+177,replace,Desire Oparanozie,Ṣèdè Opanirankozie,Désìre Óparanoziẹ
+177,replace,Ordega,Ordenga,Ordega
+178,replace,alákata-kítí.,alákatakà-kìtì.,alákata-kiti.
+181,replace,Jedvaj’s,Jedroj's,Jedvaj’s
+187,replace,bẹ́ẹ̀ni.,bẹ́ẹ̀.,bẹ̀ẹ̀ni.
+195,replace,olórí-agègbè,olórí-àgbègbè,olórí-agègbè
+204,replace,lọ́wọ́ láti gbé ní ìrẹ́pọ̀ pẹ̀lú,lọ́,lọ́wọ́ láti gbé ní ìrẹ́pọ̀ pẹ̀lú
+207,replace,alákàn,alákànkàn,àlákàn
+211,replace,UNRWA,UNRLRA,UNRWA
+215,replace,"náà,Tedros","náà,Tègbrò","náà,Tedros"
+221,replace,Bulawa,Bulaga,Bulawà
+226,replace,Flying,Magnetic,Flying
+226,replace,Squirrels,Schers,Squirrels
+226,replace,kòmẹsẹ̀oyọ,kò̩sé̩ò̩yò̩,kòmẹsẹ̀ọyọ
+226,replace,Satellites,Officers,Satellitẹ̀s
+234,replace,ìr̀nàjò,ìránjọ́,irnàjò
+241,replace,Seyni Kountche.,Sally Kiunti Kountiche.,Seyní Kountche.
+248,replace,NIBUCAA,NIBCAA,NIBUCAA
+248,replace,NACA,NCAA,NACA
+248,replace,"kògbóògùn,","kògbókògun,","kógbóògùn,"
+250,replace,AFCON,AFprep,AFCON
+263,replace,"Katz,","Katze,","Katz,"
+270,replace,Èṣùníyì,Esúniyìí,Ẹ̀sùnìyí
+278,replace,Estate,Netti,Estate
+278,replace,kórawa,kówàwá,kórawa
+284,replace,wɔ̣́n,wọ́n,wɔń
+287,replace,ògbóhùntarìgì,ògbólóǹtarìgì,ògbóhùntarìgì
+294,replace,olongo,olórí,olongo
+300,replace,mẹ́nubà,mẹ́nubbà,mẹ́nubá
+301,replace,"mẹ́tàléláàdọ́rinléníẹgbẹ̀rin(873),","mẹ́tàléláàdọ́nillọ́gbẹ̀rin (873),","mẹ́tàléláàdọ́rinléníẹgbẹ̀rin(873),"
+302,replace,kóbá,kọjá,kóbá
+304,replace,kòmẹsẹ̀oyọ̀,kò̩ṣẹ̀‐è̩yò̩,kómẹ́sẹ̀ọyó
+309,replace,Tamiflu?,Tamifù?,Tamiflu?
+310,replace,"Òjìlélẹ́ẹ̀ẹ́dẹ́gbèsándínméje,","Ojilélẹ́ẹ̀ẹ́dẹ́gbẹ̀sándíje,","Òjìléléẹ̀ẹ́dẹ́gbẹ̀sándínméje,"
+310,replace,Òjìlélẹ́ẹ̀ẹ́dẹ́gbèsándínmẹ́jọ.,Òjìlélẹ́ẹ̀ẹ́dẹ́gbẹ̀sándíje.,Òjíléléẹ̀ẹ́dẹ́gbẹ̀sándínmẹ́jọ.
+311,replace,Elkenemi,Elketemi,Elkenemi
+312,replace,níléèwòsàn,níléèọ̀sán,níléewòsàn
+312,replace,kòrónà.,COVIDà.,koroná.
+318,replace,"kàásínǹkan,","kàákánkán,","kàásínǹkan,"
+324,replace,ìtọpinipin,ìtọpinpin,ìtọ́pinìpín
+330,replace,BG:,BGB:,BG:
+336,replace,"Swarovski,","Scandinavia,","Swarovskí,"
+337,replace,àìdùnú,àìdùnnú,àìdùnú
+337,replace,tìbú,tibi,tibú
+338,replace,Hiddink,Hidduk,Hiddink
+341,replace,l’órílẹ̀-èdè,l'ílẹ̀-èdè,l’órílẹ̀-èdè
+342,replace,Odhiambo,Ohiambo,Odhiambọ́
+344,replace,"""s'ínúu","""s'ínú","""s'inúu"
+345,replace,Rotary,Cooperative,Rotary
+350,replace,atẹríbọlẹ̀,àtẹlifọ́lẹ̀,àtẹ́ríbolẹ̀
+350,replace,ọ̀rọ̀-aṣínà,ọ̀rọ̀-àṣíni,ọ̀rọ̀-asínà
+353,replace,Auschwitz-Birkenau,Auschwitz-Bikinau,Auschwitz-Birkenau
+354,replace,mústàfá,músítáfà,mustafa
+362,replace,wùnmí,gúnmi,wùnmí
+377,replace,Bayelsa,Bayela,Bayelsa
+377,replace,l’órílẹ̀,l'ílẹ̀,l’órílẹ̀
+389,replace,Bajoks,Babkos,Bajoks
+392,replace,Sarri,Sárì,Sarri
+395,replace,Uguru,Ugari,Uguru
+400,replace,alátànkáa EFF,ìlàǹkàá Ẹ̀F,alátànkáà EFF
+401,replace,"Wamba,","Wmba,","Wamba,"
+408,replace,Tamiflu,Tamifúl,Tamiflu
+410,replace,kòrónà,kóra,kọ́rọ̀nà
+420,replace,Abacha,Abache,Abacha
+424,replace,Pokémon,Magnetic,Pokemon
+427,replace,"arawa,","táwa,","arawa,"
+432,replace,Màdáámú,mọ́dààmú,Mádáámù
+435,replace,gbogbogbò,gbọgbẹ́gbò,gbogbogbo
+435,replace,Tamiflu,Tamifù,Tamiflu
+445,replace,orílẹ̀-èdè,orílẹ̀-,orílẹ̀-èdè
+448,replace,"Kompany,","Posiny,","Kompany,"
+449,replace,Ọjọ́rú,Ooru,Ọjọ́ru
+454,replace,fòǹtẹ̀,gọ́ńté,fọntẹ́
+456,delete,kòrónà,,kọ̀rọ̀nà
+456,insert,,( COVID-19.,
+463,replace,"ìmọ̀lára ìpatì,",ì,"ìmọ̀lára ipatì,"
+464,replace,"ìbílẹ̀síbìílẹ̀,","ìbílẹ́síbẹ̀sílẹ̀,","ìbílẹ̀síbiilé,"
+465,replace,ìrọlápá-rọlẹ́sẹ̀,ìrọlapa-rọsẹ̀,irọ́lápá-ròlẹ́sẹ̀
+474,replace,"Diffa,","Dífá,","Diffa,"
+483,replace,Babátúndé,Babamuté,Bàbátúndé
+484,replace,Àdìó,Abio,Adio
+485,replace,babaláwo ọ̀hún pé ifá rẹ̀,baba,babaláwo ọ̀hún pé ìfà rẹ̀
+497,replace,ìrólágbára,ìròlàngbára,irọ́lágbára
+498,replace,9:30,( 15:30,9:30
+500,replace,Ashikeni,Ashkeni,Ashikeni
+501,replace,"COIVD-19,","ÇOISEVH-19,","COIVD-19,"
+501,replace,ìsírun,ìrírun,ìṣírun
+510,replace,“Ẹnnn,"""Enna",“Ẹ̀nnń
+522,replace,kòrónà,kóńtá,kọ̀rọ̀ná
+525,replace,ọ̀tàlénírinwódínmẹ́sàn-án,ọ̀tàlénírínwọ̀nmẹ́sàn-án,òtàlénírínwódínmẹ́sàn-án
+525,replace,òjìlénírinwódín-méjì.,òjìlénírínwọ̀de òjìlénírínwọ̀dein-méjì.,òjìlénírínwódín-méjì.
+528,replace,(91),(90),(91)
+528,replace,74),73),74)
+532,replace,Crew,TM,Crew
+532,replace,Berhalter,Berstätte,Berhalter
+533,replace,Autor,Daniel,Autor
+538,replace,katsina,kàtidé,katṣìnà
+543,replace,(Wednessday),(Wobeyday),(Wednessday)
+544,replace,ọ̀nà láti ran àwọn àgbẹ̀ tí wọ́n ń,ọ̀,ọ̀nà láti rán àwọn àgbẹ̀ tí wọ́n ń
+550,replace,Tedros sọ,Tẹ̀dọ̀sọ,Tedros sọ
+552,replace,"Veblen,","Vebon,","Veblen,"
+554,replace,Hiddink,Hiddín,Hiddink
+555,replace,Kòrónà.,COVIDà.,Koronà.
+556,replace,ìṣúnọ́,ìṣúnṣọ,ìsunọ̀
+584,replace,ECOWAS,Ecowil,ECOWAS
+588,replace,aráàta.,àràárá.,araata.
+599,replace,ẹlẹ́ẹ̀kẹrìnlá,ẹlẹ́kẹ̀kẹrìnlá,elẹ́ẹ̀kẹrìnlá
+599,replace,Saud,Salvador,Saud
+601,replace,"al-Ausra, al-Qaeda,","al- Ausra, al-Qáàdà,","al-Ausra, al-Qaeda,"
+602,replace,Ẹhn...,Ẹ̀hùn...,Ehn...
+606,replace,Berhalter,Berstätte,Berhalter
+610,replace,(AFCON),(AFCO),(AFCON)
+620,replace,káàrọ́ọ̀,káàárò,kààrọ̀o
+622,replace,ìjínipa,ìjíńpá,ìjìnípa
+624,replace,Berhalter,Berhold,Berhalter
+635,replace,TSA.,TA.,TSA.
+636,replace,àtiborí,àtidẹ́ri,àtiborí
+636,replace,Bafana,Bafáyà,Bafana
+641,insert,,(Fe,
+641,replace,"Employment),","Cooperation),","Employment),"
+642,replace,àárín,à,àárín
+645,replace,“Bẹ́ẹ̀,"""Báẹ̀",“Bẹ́ẹ̀
+652,replace,VPN,Putin,VPN
+652,replace,VPN,ATM,VPN
+652,replace,inúu,inú,inúu
+654,replace,Andrej,André,Andrej
+654,replace,Juha,Markus,Juha
+654,replace,(UK,(OK,(UK
+654,replace,Baldwin.,Badwin.,Baldwin.
+655,replace,ìdààmútó,ìdàátúmọ̀,ìdààmútó
+656,replace,bẹ́ẹ̀ni.,bẹ́ẹ̀.,bẹ́ẹ̀ni.
+664,replace,Arégbéṣọlá,Àrògbéṣọlá,Àrẹ̀gbésọla
+666,replace,àwọn Ìmúró Ìlépa,à,àwọn Ìmúró Ìlépa
+678,delete,ètò ìmọ́tótó déédé àti nípa yíyẹra,,ètò ìmọ́tótó déédé àti nípa yíyẹra
+681,replace,(AFCON),(AFprep),(AFCON)
+682,replace,ìtàṣán,ìtànṣán,ìtasán
+682,replace,rìnà,rìnnà,rìnà
+683,replace,Korona,COVID,Korona
+683,replace,a-sohun-títà,a-sohun-tiwa,a-sọ́hùn-títa
+685,replace,"Bauchi,","Bọ́ọ̀tì,","Bauchi,"
+690,replace,@petrcech,@patrquez,@petrcech
+697,replace,"Ẹ̀m...màdáámú,","Ẹ̀m...mọdààmú,","Em...mádààmú,"
+700,delete,ẹ̀yẹ FA àti ife Líìgì,,ẹ̀yẹ FA àti ìfe Liigi
+710,replace,l’órílẹ̀-èdè,l'írílẹ̀-èdè,l’órílẹ̀-èdè
+712,replace,Kòrónà.,COVIDà.,Koronà.
+713,replace,Atẹríbọlẹ̀ẹ́ lè,Àtẹríbò̩ò̩lè̩,Atẹríbọ̀lẹ̀ẹ lẹ́
+714,replace,Anyamelum,Anyokoloum,Anyamelum
+714,replace,Umerum Umumbo;,Umhra Umambo;,Umerum Umumbọ̀;
+714,replace,Ogwari,Ọ̀gárì,Ògwári
+714,replace,Omasi).,Òmùṣì).,Ómásì).
+716,replace,"ìṣojúṣe,","ìsọkúsẹ,","ìṣojúṣe,"
+719,replace,bàyín.,báyẹn.,bàyín.
+724,replace,àbálé-àbálé,abẹ́lé-àbálé,abálé-abalé
+724,replace,kòsẹ́nimáamfúmi,kòṣenimánàámèfẹ́,kọ́sẹ́nimáaḿfúmi
+724,replace,mọ́kumọ̀ku,mọ̀kọ̀mọ̀kù,mọ́kùmọ̀kù
+728,replace,Kòrónà,Kọ́ńtò,Koronà
+733,replace,ẹrọ-ìbáraẹnisọ̀rọ̀?,ẹ̀rọ-ìbárèènìṣòro?,ẹ̀rọ-ìbáraẹnisọ̀rọ̀?
+735,replace,Bafana Bafana,Bakari B Fan,Bafana Bafana
+740,replace,"coronavirus,","COVID,","coronavirus,"
+749,replace,nan,↓,nan
+763,replace,Mai,Ma,Mai
+764,replace,ìkínikú-oríire,ìkíniká-oríire,ìkínikú-oríire
+768,replace,Korona,Kọ́ńtà,Korona
+769,replace,Adaríbìnrin,Adarìnbìnrin,Adaríbìnrin
+775,replace,(AFCON),(AFprep),(AFCON)
+778,replace,"UNRWA,","UNKARA,","UNRWA,"
+782,replace,àgbélélẹ̀,àgbèlè,àgbélélé
+792,replace,Medecins Sans,Mehysicians Amb,Medecins Sans
+807,replace,"àní-àní– agbẹjọ́rò tó ní lárí ni, ó ń gbádùn gbogbo àǹfààní",àní-àní-àní-àní-àní-àǹfààní,"àní-àní– agbẹjọ́rò tó ní larí ni, ó ń gbádùn gbogbo àǹfààní"
+809,replace,al-Mukarramah:,al-Mukarram:,al-Mukarramah:
+824,replace,"àkíyèsí Làbákẹ́ sí, bí óṣé ń wá",àkíy,"akiyesi Labake si, bí óṣe ń wá"
+834,replace,rọ́lá,rọra,rọ̀la
+840,replace,"---WANEP,","---WANEPP,","---WANEP,"
+843,replace,kòrónà,kóńkó,kọ́ronà
+845,replace,"líìgì,","líle,","líigi,"
+847,replace,Taliban,Tajikistan,Talibań
+847,replace,Afghan,Afghanistan,Afghan
+851,replace,ponú.,pọ́n.,pọ́nú.
+852,replace,Mọ́sálásí,Mòsálásárì,Mọsálásí
+854,replace,alálòlẹ́ẹ̀kan,alákọléèkẹ́kan,alálólẹ́ẹ̀kan
+866,replace,márùndínláàdọ́rùnún,márùndínláàdọ́rùn,márùndínláàdọ́rùnún
+869,replace,"""Bámgbóṣé","""Bágbóṣe","""Bámgbọ́ṣé"
+872,replace,Ìdá-kékééké-nǹkan-tí-ó-ṣù-pọ̀,Ìdà-kẹ̀kẹ̀kẹ̀-nǹkan-tí-ó-ṣù-pọ̀,Idà-kékèèké-nǹkan-tí-ó-ṣú-pọ̀
+874,replace,Shuaibu,Shuaish,Shuaibu
+875,replace,lọ́wọ́ lásìkò òfin,lọ́,lọ́wọ́ lásìkò òfin
+876,replace,Tamiflu,Tamifo,Tamiflu
+876,replace,Tamiflu,Tamifù,Tamiflu
+881,replace,wọ́n jẹ,wọ́,wọ́n jẹ́
+882,replace,agbagbára,agbára,agbagbára
+883,replace,Solskjaer,Solskjáter,Solskjaer
+892,replace,Kòrónà.,COVIDà.,Korona.
+897,replace,Tsanwa,Tsanba,Tsanwa
+897,replace,Dankar,Dákar,Dankar
+900,replace,alátapadà,alátagàpadà,alátapadà
+903,replace,mọ́kàndílógúndínlẹ́gbẹ̀rún,mọ́kàndínlọ́gọ́dínlẹ́gbẹ̀rún,mọ́kàndílógúndínlẹ́gbẹ̀rún
+907,replace,altìlẹyìn,olùlẹ́yìn,altìlẹyìn
+913,replace,dice,díẹ̀,dice
+915,replace,ilé-ìkónnkanpamọ́,ilé-ìkọ̀ǹkànpamọ́,ilé-ìkọ́nǹkanpamọ́
+918,replace,"Zarchi,","Zarch,","Zarchi,"
+931,replace,Bajoks,Babkos,Bajoks
+931,replace,ádọ́kọ,àdàkọ,ádóko
+932,replace,Moi,Moro,Moi
+940,replace,jákè-jádò,jákè-jáde,jákè-jádò
+941,replace,nan,↓,nan
+956,replace,fè̩wò̩n,fọwọ̀n,fẹ́wọn
+967,replace,Loewy,Loeowy,Loewy
+971,replace,"kòrónà,","kóńkó,","koroná,"
+973,replace,wùn,rún,wun
+979,replace,Uzoho,Ùṣó̩,Uzoho
+982,replace,---Coronavirus:,---C COVID:,---Coronavirus:
+985,replace,òwọ̀we,ọ̀wéwé,ọwọ́wé
+994,replace,ṣàtúnwò,sanwó,ṣàtúnwọ
+994,replace,"Bajoks,","Babkos,","Bajoks,"
+995,replace,UltraSurf,UltraWire,UltraSurf
+995,replace,Psiphon,Ababon,Psiphọń
+997,replace,Rassin,Rashin,Rassin
+1005,replace,Tsanwa,Tsambwe,Tsanwa
+1005,replace,Dankar,Dannar,Dankar
+1010,replace,Banyana Banyana,Babàna Bateana,Banyana Banyana
+1010,replace,(AWCON),(ADCCO),(AWCON)
+1014,replace,– Kompany,Kompny,– Kompany
+1017,replace,mom ọ̀,ʼọ́,mom ọ̀
+1017,replace,"dáadaha,","dáadáwà,","dáadáha,"
+1019,replace,Kánò,Kánkó,Kano
+1021,replace,Àdìó,Abio,Adiò
+1023,replace,"coronavirus,","COVID,","coronavirus,"
+1042,replace,embassy),eḿḿb),embassy)
+1042,replace,Ankara.,Chennai.,Ankara.
+1043,replace,míràn,mìíràn,míràn
+1044,replace,(114),(115),(114)
+1044,replace,(1095),(1085),(1095)
+1049,replace,Àdìó,Abio,Adíò
+1059,replace,1:59pm,2:19pm,1:59pm
+1059,replace,11:59pm,lanipm,11:59pm
+1060,replace,(AFCON),(AFprep),(AFCON)
+1064,replace,",Mathew",",Martinew",",Mathew"
+1066,replace,Gbàjàbíàmílà,Gbanábíàmílà,Gbajàbíàmílà
+1072,replace,àmútọ̀runwá,amọ̀tọ́rùnwá,àmútọ̀runwá
+1075,replace,Amangbo,Àpagbó,Àmàngbọ́
+1075,replace,lójúnà,lọ́jọ́nà,lójúná
+1079,replace,Èṣùníyì,Èṣùnyísì,Èṣùnìyí
+1082,replace,---Gómìnà,---Gmina,---Gómìnà
+1084,replace,kìnìún,kìnnìún,kìnìún
+1087,replace,kògbòógùn,kògbókògun,kógbóògùn
+1094,replace,BG:,BÍG:,BG:
+1095,replace,Agbamuche-Mbu,Agbamujẹ-Mbu,Agbamuche-Mbu
+1097,replace,COIVD-19,CO̩iUD-19,COIVD-19
+1098,replace,"ECOWAS,","Ecowil,","ECOWAS,"
+1098,replace,ECOWAS,EcoWA,ECOWAS
+1102,replace,nan,↓,nan
+1108,replace,típìnínlẹ̀,tìpinilẹ̀,tipíninlẹ̀
+1109,replace,"Butembo,","Butigbo,","Butembo,"
+1111,replace,VPN,PÍN,VPN
+1115,replace,ìfarakínra,ìfarakanra,ífarakínra
+1116,replace,VPN,Putin,VPN
+1120,replace,ìdá-kékééké-nǹkan-tí-ó-ṣù-pọ̀ aṣèyàtò tó wà nínú,ìdà-kekèèké-nǹkan-tí-ó-s,ìdá-kékèèké-nǹkan-tí-ó-ṣú-pò àṣeyàtọ̀ tó wà nínú
+1123,replace,"Veenhuijzen,olùrànlọ́wọ́","Veen Huijẹn,olùrànlọ́wọ́","Veenhuijzen,olùrànlọ́wọ́"
+1125,replace,10:10,( 10:,10:10
+1141,replace,ìfojúwiná,ìfojúwà,ìfojúwiná
+1147,replace,Chikwe Ihekweazu,Chickwe Ihkekăazu,Chikwe Ihekweazu
+1150,replace,Leganes,Leavinge,Leganes
+1152,replace,"Autor,","Atọ̀run,","Autor,"
+1154,replace,(91),(90),(91)
+1158,replace,"Jacksonville,","Petersburg,","Jacksonville,"
+1170,replace,Àdìó,Abio,Adio
+1183,replace,(114),(115),(114)
+1190,replace,aṣàkóso,àkóso,aṣàkóso
+1192,replace,"ECOWAS,","Ecował,","ECOWAS,"
+1206,delete,ìpèsè iṣẹ́.,,ìpèsè iṣẹ́.
+1211,replace,Giusani:,Giuşeni:,Giusani:
+1212,replace,eniẹlẹ́ni,ẹníléni,ẹniẹlẹ́ni
+1213,replace,Osimhen,Os Îhén,Osimhen
+1216,replace,"2011-15,","2011-,","2011-15,"
+1219,replace,(91),(90),(91)
+1220,replace,jìnọ̀,jìnnì,jìnó
+1224,replace,alálòlẹ́ẹ̀kan.,alákọléèkàn.,àlálọlẹ́ẹ̀kan.
+1229,replace,kòrónà,kóra,kọ̀rọ̀ná
+1231,replace,Zverev,Vladimir REv,Zverev
+1246,replace,aláruwo,alárìwò,alárúwo
+1247,replace,(87),(85),(87)
+1247,replace,"méjìlélọ̣̣́gọ̣̣́sànánlélẹ́gbẹ̣̣̀rún (1182),","méjìlélọ́gọ́sánlélẹ́gbẹ̀rún (118),","méjìlélọ́gọ́sànánlélẹ́gbẹ̀rún (1182),"
+1252,replace,ǹkan,nǹkan,nkan
+1262,replace,Alphonse,Christophense,Alphonse
+1267,replace,ìgànnìkó.,ìgbanikọ́.,ìgànnikọ́.
+1269,replace,(United,(UNI,(United
+1270,replace,"Rimet,","Rímfet,","Rimet,"
+1273,replace,Sarri,Gerri,Sarri
+1275,replace,ìfojúhàn,ìfojúkàn,ìfọ́júhàn
+1281,replace,NIBUCAA,NIBCAA,NIBUCAA
+1281,replace,kògbóògùn.,kògbókògun.,kógbóògùn.
+1294,replace,kòrónà,kóńpà,kọ̀rọ̀nà
+1294,replace,kòrónà,kóró,kọ́rọ̀nà
+1301,replace,“Igbákejì,"""Igbèkejì",“Igbákejì
+1301,replace,ọ́físìì,ọ́fílíì,òfìsíi
+1302,replace,ẹ̀ẹ̀kejì nínú ikọ̀,èèkej,ẹ̀ẹ̀kejì nínú ikọ̀
+1306,replace,àìfaragbàìsàn-láàyè,àìfaragbagbàìsàn-láàyè,àìfaragbaìṣan-láàyè
+1306,replace,ẹ̀dọ̀fóóró.,ẹ̀dọ̀fóró.,ẹ̀dọ̀fòòrọ̀.
+1307,replace,dídaríi,dídọ́rìí,dídaríì
+1308,replace,Rotary,Cooperative,Rotary
+1312,replace,lójúnà,lọ́jọ́nà,lójúnà
+1314,replace,ìdákẹ́rọ́rọ́,ìdákẹ̀rora,ìdákẹ́rọ́rọ́
+1322,replace,FIFA/Coca-Cola,FIFA/Cola,FIFA/Coca-Cola
+1324,replace,Dhamari,Nilari,Dhamari
+1326,replace,(Prof.,(Sp.,(Prof.
+1326,replace,"Bayero,","Bayerno,","Báyérò,"
+1326,replace,"Kánò,","Kánkó,","Kano,"
+1326,replace,Izala religious,Ibala maritim,Izala religious
+1327,replace,Fatai,Fáfáì,Fatai
+1327,replace,Hocky,Halley,Hocky
+1329,replace,"Guangzhou,","Guangdong,","Guangzhou,"
+1329,replace,káása,káá,kaàsà
+1329,replace,"kòrónà,","corona,","kọ̀ròná,"
+1329,replace,àìgbó̩nràn.,àìgbọràn.,àìgbọ̀nràn.
+1331,replace,Àjẹpẹ́,Ajẹpẹ́pẹ́,Ajẹ́pé
+1337,replace,AFCON,AFCAN,AFCON
+1339,replace,nan,↓,nan
+1341,replace,àdínkù,àdúǹkù,àdínkù
+1349,replace,ECOWAS ṣèlérí,Ecowilérí,ECOWAS ṣèlérí
+1351,replace,dice,díye,dice
+1358,replace,Àlàmú!,Jáde! Ṣámù!,Álámù!
+1359,replace,dice,díye,dice
+1377,replace,ìdá-kékééké-nǹkan-tí-ó-ṣù-pọ̀,ìdá-kẹ̀kẹ̀kẹ̀-nǹkan-tí-ó-ṣù-pọ̀,ìdá-kékèèké-nǹkan-tí-ó-ṣú-pò
+1381,replace,ìbáraeni-sọ̀rọ̀,ìbárèèní-sọ̀rọ̀,ìbáraẹni-sọ̀rọ̀
+1382,replace,igbá-kejì,igbák-kejì,igbá-kejì
+1385,replace,10:40am,Octoberam,10:40am
+1385,replace,Korona,Kọ́ńtà,Kóroná
+1394,replace,kẹ́míkà,kẹ́ńyà,kẹ́miká
+1412,replace,lókùrin,lọ́kùnrin,lọkùrin
+1418,replace,Okonjo-Iweala,Ọ̀kọ́jọ́-Ìwéálà,Ọ̀kọ̀ńjọ-Ìwéalá
+1431,replace,AFCON,AFprep,AFCON
+1440,replace,Atẹríbọlẹ̀,Àtẹlifọ́lẹ̀,Atẹríbọlẹ̀
+1442,replace,"(Pulse nightclub),","(Electronic night club),","(Pulse nightclub),"
+1444,replace,Katz,Kats,Katz
+1444,replace,"eSports event),","e Sports Events),","eSports event),"
+1445,replace,àríngbùngbun,àìǹgbùngbùn,àríngbùngbùn
+1448,replace,gbìyàjú,gbìyànjú,gbìyàjú
+1452,replace,Bauchi-,Babí-,Bauchi-
+1452,replace,Rivers-1,Rivers-,Rivers-1
+1455,replace,AWCON,Awa CON,AWCON
+1456,replace,"NIBUCAA,","NIBCAA,","NIBUCAA,"
+1456,replace,kògbóògùn,kògbólóògùn,kógbóògùn
+1458,replace,"mọ̀ríńgà,","mọ́ríńdà,","moringa,"
+1464,replace,àká-ìwífúni-alálàyé,àká-ìwífúnni-alálàyé,aká-ìwífúni-alálàyé
+1469,replace,tako,kọ́,tako
+1471,replace,CompletesportsNàìjííríà.com,Completemodi naijiria.com,CompletesportsNàìjííríà.com
+1473,replace,Katz yòmbó,Katze yọ̀ǹgbò,Katz yombo
+1473,replace,UNRWA –,UNRwanda-,UNRWA –
+1475,replace,ìwífúni-alálàyé,ìwífúnni-alálàyé,ìwífúni-alálàyé
+1476,delete,náà.,,náà.
+1477,replace,kọ́sọ́,kọsẹ̀,kọ́so
+1483,replace,ohun-amáyédẹrùn,ohun-amòyedẹrùn,ohun-amáyédẹrùn
+1485,replace,El-Shenawy,El-Shenaw,El-Shenawy
+1485,replace,Hegazi.,Hegari.,Hegazi.
+1489,replace,ìṣèmbayé,ìṣẹ̀mábáyé,ìṣẹ̀m̀báyé
+1489,replace,olùjáwé,olùwáyé,olùjáwé
+1491,replace,jíjínà,jíjìnnà,jíjìnà
+1496,replace,BG:,GB:,BG:
+1501,replace,"tànkálẹ̀.""","táǹpàlẹ̀.""","tànkálẹ̀."""
+1502,replace,"Osagie Ehanire,","Ọsiré,","Osagie Ehanire,"
+1502,replace,"Chikwe Ihekweazu,","Chickwe Ihokeazu,","Chikwe Ihekweazu,"
+1503,replace,ìjàmbá,ìjàgbá,ìjàmbá
+1504,replace,ìgbọ́ra-ẹni,ìgbéra-ẹni,ìgbọ́ra-ẹni
+1505,replace,BG:,GB:,BG:
+1510,replace,BG:,BÍG:,BG:
+1510,replace,mẹ́nuba,mẹ́nubbà,mẹ́nuba
+1516,replace,ọ́físì,òṣìṣẹ́,òfisì
+1518,replace,"bẹ́ẹ̀ni,","bẹ́ẹ̀tì,","bẹ́ẹ̀ni,"
+1520,replace,Zarchi,Zarchā,Zarchi
+1523,replace,àtakò-Tamiflu,àtakò-Tamif,àtakò-Tamiflu
+1525,replace,Xerox,Xmple,Xerox
+1533,replace,"CFA,","Cameroon,","CFA,"
+1533,replace,Emirates,Emir,Emirates
+1533,delete,inú,,inú
+1545,replace,aṣèlérí,àṣeérí,aṣelérí
+1550,replace,"""anonymizer""","""anæsthesizer""","""anonymizer"""
+1553,replace,ECOWAS,Ecowil,ECOWAS
+1555,replace,kògbóògùn.,kògbólóògùn.,kògbóògùn.
+1564,replace,kòrónà,kóra,kórọ̀nà
+1565,replace,tẹnpẹlẹ,tẹpẹlẹ,téńpèlé
+1568,replace,kògbóògùn,kògbólóògùn,kògbóògùn
+1568,replace,kògbóògùn,kògbókògun,kógbóògùn
+1568,replace,NIBUCAA,NIBCAA,NIBUCAA
+1570,replace,kòrónà,kóńtá,kọ̀rọ̀ná
+1570,replace,151),1989),151)
+1571,replace,USB.,US.,USB.
+1572,replace,"mẹ́tàdínlọ́gbọ̀nléníẹgbẹ̀ta(627),","mẹ́tàdínlọ́gbọ̀nlénígbẹ̀ta (627),","mẹ́tàdínlọ́gbọ̀nléníẹgbẹ̀ta(627),"
+1573,replace,Sadique,Sadiq,Sadique
+1582,replace,ọ̀darànmọràn,ọ̀dànmọ̀ràn,ọ̀darànmọ̀ràn
+1587,replace,Bafana Bafana,Bafafánà,Bafana Bafana
+1597,replace,káàárẹ,kààrẹrẹ,kaàárẹ̀
+1597,replace,"NIBUCAA,","NIBCAA,","NIBUCAA,"
+1601,replace,Bafana Bafana,Bakari Bakari,Bafana Bafana
+1601,replace,Serero,Sesere,Serero
+1601,replace,SBV,SSV,SBV
+1601,replace,(AFCON),(AFCO),(AFCON)
+1607,replace,Babatunde,Babamuté,Babátúndé
+1611,replace,Yahaya,Yayaran,Yahaya
+1612,replace,òdiwọ̀n-ìbìlù,òdìwọ̀n-ìbẹ̀lú,òdiwọ̀n-ìbìlù
+1613,replace,Gombi,Gomi,Gombi
+1621,replace,ECOWAS,EcoWási,ECOWAS
+1621,replace,ECOWAS,Ecowilá,ECOWAS
+1624,replace,Maccabi,Maccabei,Maccabi
+1625,replace,MTN,MTK,MTN
+1632,replace,Sarri-,sari-,Sarri-
+1638,replace,"Eboe-Osuji,","Ebọe-Oshoji,","Ẹboe-Oṣuji,"
+1638,replace,Brichambut,Brichbáb,Brichambut
+1640,replace,"Kallon,","Klopp,","Kallon,"
+1640,replace,Nàjíríà,Nàìjíríà,Nájíríà
+1641,replace,$308,$108,$308
+1641,replace,Abacha,Abache,Abacha
+1642,replace,(N123.,(N119.,(N123.
+1651,replace,fúni,fúnni,fúnì
+1652,replace,ṣiniṣin,ṣinṣin,sinísin
+1660,replace,Odisha,Obisha,Odisha
+1665,replace,Jedvaj,Jedroj,Jedvaj
+1666,replace,paná-paná,panápaná-paná,paná-paná
+1669,replace,"Organisation,","organization,","Organisation,"
+1669,replace,Okonjo-Iweala,Okoński-Iwéálà,Okonjọ-Ìwéalá
+1673,replace,Ọ̀ṣínbànjò,Ọsinbajọ,Ọ̀sìnbanjò
+1678,replace,(NCC),(NP),(NCC)
+1678,replace,oníbàráà,onírábàá,oníbàràa
+1682,replace,àtúndaríi,atuńdíríi,àtúndaríi
+1683,replace,oní-kẹrosíìnì.,oní-kéròṣìnìí.,oní-kẹ̀ròsíini.
+1686,replace,Guardiola,Mattiola,Guardiolá
+1686,replace,Raheem Sterling,Rakeer Bradley,Raheem Sterling
+1688,replace,Jacksonville,Alabama,Jacksonville
+1691,replace,Afelokhai,Afetajíh,Afelokhai
+1691,replace,Olaoluwa,Ọlọ́ọ̀lùwà,Ọláolúwa
+1692,replace,Bitmojì.,Bítọ́jí.,Bitmoji.
+1694,replace,(87),(85),(87)
+1694,replace,Bauchi,Bábélì,Bauchi
+1695,replace,ìfẹ̀rílàdí,ìfetílàdí,ìfẹ́rílàdì
+1695,replace,Authy),Auty),Authy)
+1704,replace,http://twitter.com,www:// Twitter.com,http://twitter.com
+1708,replace,ìjàmbá,ìjàgbá,ìjàmba
+1708,replace,esport.,fẹ́tò.,esport.
+1712,replace,Sevilla,Sevil,Sevilla
+1713,replace,Fólórunshó,Fọlọ́runṣọ,Fọlọ́runshọ
+1714,replace,Ọgọọgọ́rùn-ún,Ogọ́gọ́rùn-ún,Ọgọọgọ́rùn-ún
+1721,replace,ajọ̀fẹ́,ajáfẹ̀,àjọfẹ̀
+1722,replace,kékerénínú,kẹ̀rẹ̀kẹ̀rẹ̀nu,kékeréninu
+1723,replace,"alábàṣepọ̀,","aláàbáṣepọ̀,","alábáṣepọ̀,"
+1727,replace,kògbóògùn,kògbólóògùn,kògbóogùn
+1727,replace,kògbóògùn,kògbókògun,kògbóògùn
+1736,replace,Ẹ̀̀rìnkan,Ẹnìkan,Erinkan
+1736,replace,6238.,6258.,6238.
+1746,replace,narùn,lárùn,nàrun
+1747,replace,whatsapp,Skype,whatsapp
+1748,replace,Leontief,Leonlow,Leontief
+1748,delete,"bẹ́ẹ̀ sì ni,",,"bẹ́ẹ̀ sì ni,"
+1752,replace,(UNGA74),(UNA74),(UNGA74)
+1762,replace,Kòrónà,Corona,Koronà
+1762,replace,ní Bauchi,níbacheri,ní Bauchi
+1773,replace,Berhalter,Berhár,Berhalter
+1774,replace,Tokelo,Toboplo,Tokelo
+1779,replace,BG:,BÍG:,BG:
+1789,replace,Mústàfá.,Salvatore.,Mustafa.
+1790,replace,àìdè̩rùn,ìdádùn,àìdẹ́rùn
+1795,replace,Abdulmajid,Abdulmarid,Abdulmajid
+1803,replace,Àdìó,Abio,Adio
+1811,replace,bẹ́ẹ̀ni,bẹ́ẹ̀,bẹ́ẹ̀ni
+1824,replace,504,501,504
+1831,replace,"Èrèlé,","Elele,","Èrèlé,"
+1832,replace,ìyọníṣẹ́,ìyọnisí,iyọ̀niṣẹ́
+1836,replace,Ballon,FIFA,Ballon
+1838,replace,aláìlérò,aláìléso,aláìlérò
+1841,replace,"(238),","(38)),","(238),"
+1843,replace,"oníbàráà,","onírábàá,","oníbàràá,"
+1844,replace,"Gómìnà,","Gmina,","Gómìnà,"
+1844,replace,Abass.,Abas.,Abass.
+1846,replace,"Faduyile,","Faduyele,","Faduyile,"
+1849,replace,sc sẹ,gbé,sc ṣe
+1851,replace,Afelokhai,Afetajíe,Afelokhai
+1853,replace,ìṣínípòkiri.,ìṣíṣípòkiri.,ìsínípòkiri.
+1856,replace,C-130H,C-13H,C-130H
+1856,replace,"gbóhúnjẹ-fẹ́gbẹ́,","gbóúnjẹ-fẹ́gbẹ́,","gbóhùnjẹ-fẹ́gbẹ́,"
+1860,replace,Madinah Prince Khalid,Maalad,Madinah Prince Khalid
+1860,replace,"Faisal Al-Saud,","Fayette Al- Saud,","Faisal Al-Saud,"
+1860,replace,Madina,MADA,Madina
+1861,replace,tikéde,tìkọ́de,tikéde
+1862,replace,"Rising,","Spread,","Rising,"
+1862,replace,Soccer,Football,Soccer
+1881,replace,Ìbàdàn,Ibalo,Ìbàdàn
+1883,replace,coronavirus,còrùn,coronavirus
+1883,replace,Bayelsa.,Bayela.,Bayelsa.
+1890,replace,Flickers,Fligers,Flickers
+1895,replace,"VPN,","ATM,","VPN,"
+1903,replace,ìpinlẹ́mìí,ìpilẹ̀mìí,ìpínlẹ̀míì
+1912,replace,ìdákẹ́rọ́rọ́,ìdákẹ̀rora,ìdákẹ́rọ́rọ́
+1918,replace,Bauchi.,Bàbìtì.,Bauchi.
+1922,replace,pàkàkì.,pákí.,pàkàkí.
+1930,replace,AFCON,AFCAN,AFCON
+1937,replace,Jedvaj,Jedroj,Jedvaj
+1940,replace,ìfọmọlúàbíṣe,ìfọmọlúláàbiṣẹ́,ìfọ̀mọlùàbíṣe
+1941,replace,ẹlẹ́ẹ̀kkejì,ẹlẹ́ẹ̀kejì,ẹ̀lẹ́ẹ̀kkejì
+1943,replace,Madame CJ,Mandarine JW,Madame CJ
+1943,replace,ìṣaralóoge,ìṣaralóge,ìsáralóògé
+1945,replace,Korona.,Kọ́ńtà.,Koroná.
+1949,replace,"Lebanon,","Lẹ́bán,","Lebanon,"
+1949,replace,Lebanon,Liban,Lebanon
+1949,replace,Lebanon,Liban,Lebanon
+1952,replace,Kompany,Kompny,Kompany
+1953,replace,BG:,BÍG:,BG:
+1958,replace,Rotary,Eagle,Rotary
+1958,replace,"Rassin,","Rasin,","Rassin,"
+1960,replace,bẹ́ẹ̀ni,bẹ́ẹ̀,bẹ́ẹ̀ni
+1964,delete,"bá gba àlejò àwọn ènìyàn bó ṣe tọ́ ni, tí wọ́n",,"bá gba àlejò àwọn ènìyàn bó ṣè tò ni, tí wọ́n"
+1964,replace,dẹ́rùba,derúgba,dẹ́rùba
+1969,replace,"""configure""","""midi""","""configure"""
+1969,replace,"""connect""","""square""","""connect"""
+1978,replace,ṣàdéédé,ṣàdédé,sádéédé
+1979,replace,ìfàyàrán,ìfarahàn,ìfàyàrán
+1994,replace,Bayelsa,Bayela,Bayelsa
+1996,replace,dẹ́rùba,derúgba,dẹ́rùba
+1999,replace,ajọ̀fẹ́.,ajáfẹ́.,àjọfẹ́.
+2007,replace,Taliban,Tahiti,Talibań
+2007,replace,Afghan,Afghanistan,Afghan
+2012,replace,"Diffa,","Effa,","Diffa,"
+2016,delete,bi,,bí
+2019,replace,nkan,nǹkan,nkan
+2028,replace,Tokumbo Adesanya,Tọ́kúbọ Adéṣánà,Tokumbo Adesànya
+2028,replace,"Onosanya,","Onotania,","Onosanya,"
+2028,replace,pẹ̀lú bí,p,pẹ̀lú bí
+2031,replace,lórílẹ̀-èdè United,lórílẹ̀-è,lórílẹ̀-èdè United
+2037,replace,àmútọ̀run,àmọ̀tọ́run,àmútọ̀run
+2039,replace,panilẹ́rìn,panilérén,panilẹ́rin
+2044,replace,Wolverhampton Wanderers,Hughhampton Tourers,Wolverhampton Wanderers
+2044,replace,yàjóyàjó,yàjọ̀jọ,yàjóyàjọ
+2044,replace,OwngoalNàìjííríà.com,Owngól Náìjííríà.com,OwngoalNàìjííríà.com
+2044,replace,SIPG,SIpeg,SIPG
+2045,replace,adidas,2:2,adídás
+2047,replace,"Monaco,","Mona,","Monaco,"
+2048,replace,Leganes,Leaving,Leganes
+2049,replace,(224).,(22]).,(224).
+2053,replace,"tẹ̀bẹ̀,","tẹ́tẹ́,","tẹ̀bẹ̀,"
+2068,replace,àrọ̀rọ̀,òróró,aròrọ̀
+2070,replace,Tamiflu.,Tamifúl.,Tamiflu.
+2073,replace,Afelokhai gẹ́gẹ́ bí arọ́pò Uzoho,Afet̩ Aioho,Afelokhai gẹ́gẹ́ bí arọ́pò Uzoho
+2078,replace,Degi-Eremienyo,Degi-Eremiéyọ,Degi-Eremienyọ
+2078,replace,Bayelsa,Bayela,Bayelsa
+2082,replace,Telifís̩àn,Tẹlifiran,Tẹ́lifisàn
+2083,replace,Ansorge,Anstelle,Ansorge
+2083,replace,ìṣèmbayé,ìṣẹ̀máyé,ìṣẹ̀m̀báyé
+2086,replace,"""Coronavirus"",","""C COVID,""","""Coronavirus"","
+2090,replace,ẹrọ-ìbáraẹnisọ̀rọ̀,ẹ̀rọ-ìbárèéníṣòro,ẹ̀rọ-ìbáraẹnisọ̀rọ̀
+2092,replace,"Widmann-Mauz,","Widmann-Maez,","Widmann-Mauz,"
+2095,replace,Olúkólù,Olukulu,Olúkolù
+2101,replace,Lybia,Lìbíà,Lybia
+2102,insert,,bẹ̀ẹ̀ bẹ̀ẹ̀ bẹ̀ẹ̀,
+2105,replace,Lebanon,Liban,Lebanon
+2109,delete,èdè àgbáyé wọ̀yá,,èdè àgbáyé wòyá
+2118,replace,fẹli-fẹli:Ìjàm̀bá,fẹli-fẹ́lì:Ìjàgbá,fẹ́li-fẹ́li:Ìjàmbá
+2120,replace,"dàgó,","dọ̀dọ́,","dàgó,"
+2123,replace,kílàńkó,kíkànńgọ́,kílàńkó
+2124,replace,Okonjo-Iweala,Oko jókànjọ-Iwéálà,Okonjọ-Ìwéalá
+2124,replace,COIVD-19.,COIkád-19.,COIVD-19.
+2126,replace,Mádàánilófò,mọ́dàánilọ́fọ,Màdáánílófo
+2128,replace,ìfẹ̀rílàdí,ìfetílàdí,ìfẹ̀rílàdi
+2128,replace,ìfẹ̀rílàdí,ìfetílàdí,ìfẹ̀rílàdi
+2130,replace,Aviation,Ackerman,Aviation
+2131,replace,Allianz,Atletico,Allianz
+2135,replace,ko̩tíikún,kọ́tìkùn,kòtíìkùn
+2137,replace,NASFAT;,RASTAF;,NASFAT;
+2137,replace,lóríṣiríísi,lóríṣiríṣi,lóríṣiríiṣi
+2137,delete,ìlànà yìí.,,ìlànà yìí.
+2141,replace,"""eff.org/https-everywhere""","""af.org/ https-paradise""","""eff.org/https-everywhere"""
+2141,replace,atẹríbọlẹ̀,àtẹlifọ́lẹ̀,àtẹríbọlẹ̀
+2141,replace,"""eff.org"",","""af.org"",","""eff.org"","
+2141,replace,"""https-everywhere.”",""" https-overédè.""","""https-everywhere.”"
+2144,replace,Kaulard,Haulard,Kaulard
+2152,replace,Agbẹjẹ́rò,Àgbéjọ́rò,Agbéjèró
+2160,replace,aágànná,àáńgáńgá,aàgànna
+2161,replace,nan,↓,nan
+2163,replace,"kìrìstẹ́nì,","kiríṣẹ́ni,","kìristẹni,"
+2164,replace,orílẹ̀-ède níbi tí wọ́n bá ti ń sọ irú àwọn,orílẹ̀-,orílẹ̀-èdè níbi tí wọ́n bá ti ń sọ irú àwọn
+2165,replace,"amúnkandobu,","amúǹkèdòbù,","àmúnkandóbú,"
+2170,replace,adiẹ̀yìnmú,adìyìnmù,ádìẹ̀yíńmú
+2170,replace,oríṣìíríṣìí,oríṣiríṣiì,oríṣìíríṣìí
+2174,replace,afẹ̀rílàdí,àfetérédí,àfẹ́rílàdì
+2180,replace,òjìlélẹ́gbèjọlémárùn-ún,òjìlélẹ́gbẹjọ́mẹ́rùn-ún,òjìlélẹ́gbẹ̀jọlémárùn-ún
+2182,replace,kòrónà,kóńkó,kọ̀rọ̀ná
+2184,replace,Jeddah.,Jedelijk.,Jeddah.
+2187,replace,Faisal Al-Saud,Fayette Al- Saud,Faisal Al-Saud
+2197,replace,"màdáámú,","mọdààmú,","mádààmú,"
+2197,replace,gérégé.,gẹ̀rẹ̀rẹ̀.,gerẹ́ge.
+2201,replace,ìrànwọ́,ìrà,ìrànwọ́
+2209,replace,Guernsey,GUggeński,Guernsey
+2211,replace,mohammed,mọhamed,mohammed
+2211,replace,ìlanilọ́yẹ̀,àlanilóye,ìlanilóye
+2211,replace,ìlanilọ́yẹ̀,àlanilóye,ìlanilọ́ye
+2223,replace,Sanofi-Aventis,Sanofí-ACTAs,Sanofi-Aventis
+2224,replace,relishes,réleníms,relishes
+2228,replace,"rọ̀sà,","sọ́ra,","roṣà,"
+2231,replace,ìjàm̀bá,ìjàmà,ìjàmbá
+2235,replace,Àlàmú.,Àjálù.,Álámù.
+2237,replace,(111),(101),(111)
+2241,replace,AFCON,AFprep,AFCON
+2247,replace,ECOWAS,EcoWási,ECOWAS
+2250,replace,"PLC,","APC,","PLC,"
+2250,replace,Dunamis,Dunmis,Dunamis
+2252,replace,Tedros Adhanom Ghebreyesus,Tẹ́sódò Dhégbèsus,Tedros Adhanom Ghebreyesus
+2257,replace,Ìdákẹ́rọ́rọ́,Ìdákẹ̀rora,Ìdákẹ́rọ́rọ́
+2267,replace,nkan,nǹkan,nkan
+2269,replace,"AFCON,","AFprep,","AFCON,"
+2272,replace,aágànná,àáńgáńdà,àágànna
+2275,replace,ìfẹ̀rílàdí,ìfetílàdí,ìfẹ́rílàdi
+2284,replace,adaranjẹ̀,adánjẹ,adarànjẹ́
+2285,replace,VPN,Putin,VPN
+2288,replace,báṣu-bàṣu,báṣubù-bàṣu,báṣu-báṣù
+2290,replace,làkalè̩,lákọlé,làkalẹ̀
+2291,replace,"“Cheyenne,","""Cheyne,","“Cheyenne,"
+2300,replace,katsina,kàtúnà,katsina
+2303,replace,òmwòran:,ọ̀mọ̀ràn:,ọ̀m̀wòran:
+2303,replace,àrùlà.,àrùnlà.,àrùlà.
+2304,replace,http://proxy.org/),http://mutí.org/),http://proxy.org/)
+2311,replace,Madinah,Maidnah,Madinah
+2317,replace,Súńńdè,Sunnda,Sunnde
+2321,replace,"(WACS),","(WCS),","(WACS),"
+2325,replace,(114),(115),(114)
+2325,replace,80),73),80)
+2325,replace,Gombe,Gbọ́pẹ́,Gombe
+2326,replace,Sevilla.,Sevil.,Sevilla.
+2327,replace,"Bótiwùkíórí,","Bótùwíkọ́ọ́rí,","Bótiwùkíórí,"
+2335,replace,NiBUCAA,NiBCAA,NíBUCAA
+2335,replace,kògbóògùn,kògbólóògùn,kògbóògùn
+2338,replace,Alukoro,Alūkkoro,Àlùkòrò
+2340,replace,ìdá-kékééké-nǹkan-tí-ó-ṣù-pọ̀,ìdà-kẹ̀kẹ̀kẹ̀-nǹkan-tí-ó-ṣù-pọ̀,ìdá-kẹ̀kèèké-nǹkan-tí-ó-ṣú-pọ̀
+2342,replace,"márùndínlọ́gbọ̀n,lọ́jọ́","márùndínlọ́gbọ̀n,jọjọ","márùndínlọ́gbọ̀n,lọ́jọ́"
+2348,replace,"Shuabu,","Shuaju,","Shuabu,"
+2348,replace,kògbóògùn,kògbólógún (,kògbóògùn
+2348,replace,Ọbásanjọ́.,Ọbànjọ́.,Ọbasanjọ́.
+2350,replace,Shuaibu,Shuabubu,Shuaibú
+2352,replace,"òkèkèrè,","òkèèrè,","òkékeré,"
+2353,replace,COIVD-19,COIDIVH-19,COIVD-19
+2354,replace,kòrónà,kóra,kọ̀rọ̀ná
+2356,replace,Lipitor,Lipitori,Lipitor
+2362,replace,agbègbèkágbègbè,agbégbèkegbègbè,agbègbèkágbègbè
+2364,replace,ìfojúwiná,ìfojúwà,ìfojúwinà
+2368,replace,EFF,EW,EFF
+2376,replace,mọ́kàndílógúndínlẹ́gbẹ̀rún,mọ́kàndínlọ́gọ́rùndínlẹ́gbẹ̀rún,mọ́kàndílógúndínlẹ́gbẹ̀rún
+2376,replace,"Gombe,","Gbọ́ngẹ́,","Gombe,"
+2380,replace,Guardiola.,Mattiola.,Guardiọ̀la.
+2385,replace,pọwó-pọwó,kọ́wọ́-pọwọ́,powọ́-powó
+2385,replace,ìbáraẹni,ìbárèènì,ìbáraẹni
+2385,replace,"Techno, orísiirísii","Technology, oríṣiríṣii","Techno, oríṣìíríṣìí"
+2388,replace,Ìbàdàn,Ibodàn,Ìbàdàn
+2388,replace,gúsù,gúúsù,gúsù
+2393,replace,Ẹm...,Ẹ...,Em...
+2395,replace,BG:,GB:,BG:
+2404,replace,ECOWAS,Ecował,ECOWAS
+2404,replace,ECOWAS,Ecowil,ECOWAS
+2405,replace,aráàta,àràárá,araata
+2408,replace,Sàídù,Ṣàdùnù,Saìdu
+2409,replace,"Accra,","Addra,","Accra,"
+2409,replace,Banyana Banyana,Babàna Bateana,Banyana Banyanà
+2412,replace,"Emefiele,","Emefíse,","Emefielé,"
+2413,replace,AbdulRahmon Àbọ̀lọrẹ,Abdul Rahmon Aboludé,AbdulRahmon Abolore
+2413,replace,Gor Mahia,Gorawatia,Gor Mahia
+2414,replace,"Dandume,","Dadumae,","Dandume,"
+2414,replace,Kankara.,Kayette.,Kankara.
+2418,replace,Ọgbọ̀ọjọ́,Ọgọ́jọ́,Ógbọ́ọjọ́
+2427,replace,"Gàm̀bàrí,","Gābérì,","Gàm̀bárí,"
+2430,replace,yóòọ̀,yòó,yóoo
+2443,replace,"“WANEP, ECOWAS/AU","""WÁNP, Ecował/ AU","“WANEP, ECOWAS/AU"
+2444,replace,"ọ́rárá,","òra,","órárá,"
+2444,replace,aláfòruwọ̀lú.,aláfọ̀rọ̀wọ̀lù.,aláforúwọ̀lú.
+2450,replace,"kòrónà,","kọ́ńtà,","koròná,"
+2454,replace,"Samuel Kalu,","Aloulu,","Samuel Kalu,"
+2459,replace,"kòrónà,","kóńtá,","kọ̀rọ̀ná,"
+2460,replace,N123.50,N119.40,N123.50
+2464,replace,"""sìstá"",","""síta"",","""sístà"","
+2468,replace,gíẹ́gíẹ́,gígèdìe,gìẹ̀giẹ̀
+2471,replace,Lebanon,Lẹ́bánónà,Lẹbanon
+2472,replace,"ẹ̀rọ-ìbáraẹni-sọ̀rọ̀,","ẹ̀rọ-ìbárèènì-sọ̀rọ̀,","ẹ̀rọ-ìbáraẹni-sọ̀rọ̀,"
+2474,replace,"Jyrki Pulkkinen,","Jørge Pulkkin,","Jyrki Pulkkinen,"
+2474,replace,"Sareva,","Sarava,","Sareva,"
+2478,replace,oríṣìíríṣìí,oríṣiríṣiì,oríṣìíríṣìí
+2486,replace,Badamasi,Bakamásì,Badamasi
+2489,replace,Lipitor,Lipitori,Lipitor
+2494,replace,kòmẹsẹ̀óyọ,kòṣẹ́ṣẹ́ọ́yọ́,kọmẹ́sẹ̀óyọ
+2494,replace,kejìlá.,kej,kejìlá.
+2498,replace,Deloitte,Dehook,Deloitte
+2498,replace,Inclusion,Internationon,Inclusion
+2503,replace,ẹm... ẹm...,ẹ... ẹ̀mí...,em... em...
+2504,replace,Cable,Panel,Cable
+2511,replace,(Wednessday),(Wrayerday),(Wednessday)
+2513,replace,Bramoh,Straboh,Bramoh
+2513,replace,gbgbo,gbogbo,gbgbò
+2518,replace,AWCON,AwaCO,AWCON
+2522,replace,Rotary,Eagle,Rotary
+2522,replace,l’órílẹ̀-èdè,l'írílẹ̀-èdè,l’órílẹ̀-èdè
+2530,replace,Krakow,Poland,Krakow
+2539,replace,míràn,mìíràn,míràn
+2545,replace,Hyundai,Mitsubishi,Hyundai
+2547,replace,Merkel,Schmidt,Merkel
+2560,replace,ECOWAS,Ecowil,ECOWAS
+2562,replace,Oghenekaro,Ọ̀gbẹ́nàkarò,Oghenekaro
+2562,replace,"Osimhen,","Osikhen,","Osimhen,"
+2562,replace,Success,Record,Success
+2566,replace,BG:,BÍG:,BG:
+2570,replace,fúni,fúnni,fúnì
+2572,replace,Bafana Bafana,Bakari Bakari,Bafana Bafana
+2573,replace,Làbákẹ́,Labẹkẹ́,Lábáke
+2575,replace,dárò,dáko,dárọ
+2580,replace,Leganes,Leaving,Leganes
+2584,replace,(UNWTO/UNESCO,(UNConvention/UNESCO,(UNWTO/UNESCO
+2588,replace,Zverev,Vladimirrev,Zverev
+2590,replace,(COP24,( Col 24,(COP24
+2590,replace,"(UNFCCC),","(NFACDC),","(UNFCCC),"
+2590,delete,"ọjọ́ kẹ́rin, oṣù",,"ọjọ́ kẹrin, oṣù"
+2591,replace,"ahh,","aáhù,","ahh,"
+2593,replace,bọkànjẹ́,bò̩ńjẹ́ńjò̩,bọkànjẹ́
+2594,replace,ẹlòmìíràn,ẹlòmíràn,ẹlòmìíràn
+2613,replace,Solskjaer,Solskjáter,Solskjaer
+2615,replace,ìsípa yátí,ìṣípayá yítí,ìṣípa yátí
+2619,replace,oníbàráà,oníbàáràà,oníbàràà
+2623,delete,BG:,,BG:
+2624,replace,kòrónà,kóńdó,kòroná
+2631,replace,rẹ́sẹ̀,ṣẹ̀ṣẹ̀,rẹ̀ṣe
+2632,replace,Stallion,Sylvion,Stallion
+2634,replace,(AFCON),(AFprep),(AFCON)
+2638,replace,wan,wọn,wàn
+2638,replace,"8:35pm,","gúlémpm,","8:35pm,"
+2639,replace,s'ínúu,s'ínú,s'inúu
+2644,insert,,dúró...,
+2651,replace,kónílé-gbéle- Kọmísọ́nà,kónílé-gbẹ́lẹ̀-kọ́mẹ́síńà,kọ́nílé-gbélẹ̀- Kọ́mísọ́nà
+2660,replace,ọ̀tà-lé-lọ́ọ̀dúnrún,ọ̀tà-lé-lọ́dọọdúnrún,ọ̀ta-lé-lọ́ọ̀dúnrún
+2660,replace,àrùn-ọlọ́jẹ̀-ọ̀nà-èémí náà ti fa ewu sí ètò àjẹsára àìfaragbàìsàn-láàyè,àrùn-ọlọ́jẹ-ọ̀ àìfaragbagbàìsàn-láàyè,àrùn-olójẹ-ọ̀nà-èémí náà ti fa ẹ̀wù sí ètò ajẹsára àìfaragbaìṣàn-láàyé
+2661,replace,ìralnwọ́,ìrànwọ́,ìràlńwọ
+2665,replace,Sarri,Sárì,Sarri
+2667,replace,"Olapade,","Ọlajàde,","Ọlápàdé,"
+2667,replace,Athelethics,Athel Ethis,Athelethics
+2667,replace,Olapade,Ọlajàdé,Ọlápàdé
+2667,replace,foods,fingers,foods
+2675,replace,díìskì,díìkì,diìskì
+2676,replace,"Afghan, Mohebullah","Afghanistan, Moheb Hasan","Afghan, Mohebullah"
+2680,replace,l’álàáfíà,l'áfíà,l’álàáfíà
+2682,replace,kògbóògùn,kògbólóògùn,kògbóògùn
+2686,replace,Window,Word,Window
+2688,replace,---NIBUCAA:,---NIBCAA:,---NIBUCAA:
+2688,replace,kògbóògùn.,kògbókògun.,kógbóògùn.
+2690,replace,"Ìkúnfúnọpẹ́,","Ìkùnfúńpẹ́,","Ìkúnfúnọpẹ,"
+2691,replace,ìpọ̀jọjọ,ìpójò,ipọ̀jọjọ
+2695,replace,Ecowas,Ecowal,Ecowas
+2700,replace,adiẹ̀yìnmú,adìyìnmú,àdìẹ̀yìnmú
+2700,replace,"Udinese,","Udrecha,","Udinese,"
+2700,replace,Success,Strategie,Success
+2701,replace,"Butembo,","Butigbo,","Butembo,"
+2707,replace,AFCON,AFprep,AFCON
+2712,replace,Guterres:,Guvier:,Guterres:
+2713,replace,Èṣùníyì,Èṣùnyí,Èsùnìyí
+2717,replace,"adágúndò,","àdàgbùndọ̀,","adágúndó,"
+2717,replace,j,jẹ́,j
+2722,replace,"coronavirus,","COVID,","coronavirus,"
+2727,replace,yò̩nǹda,yọ̀ǹda,yọ̀nńdá
+2727,replace,Kòrónà,Kọ́ńlá,Koroná
+2733,replace,"Ṣàdéédé,","Ṣàdédé,","Sádéédé,"
+2745,replace,Timipre,Tíbi Pre,Timipre
+2747,replace,bọ́tíìnì,bọ́tìnì,bọ̀tiìnì
+2750,replace,Bauchi,Bábélì,Bauchi
+2753,replace,kòrónà,kóra,kọ̀róná
+2756,replace,kòrónà,corona,kọ̀rọ̀ná
+2756,replace,Guangzhou,Guangdong,Guangzhou
+2757,replace,Àdìó,Abio,Adìò
+2760,replace,onítumpulu.,onítúbúrú.,onítumpulu.
+2764,replace,dẹ́rùba,derúgba,dẹ́rùba
+2764,replace,oníbàráà,onírábàá,oníbáràa
+2765,replace,Jòkùmọ̀ọ́,Jokuròó,Jòkùmọ̀ọ́
+2769,replace,AFCON: Bafana Bafana,AFprep: Baf Faná Bafási,AFCON: Bafana Bafana
+2770,replace,lẹ́yìn tí eré bọ́ọ̀lù,lẹ́,lẹ́yìn tí eré bọ́ọ̀lù
+2774,replace,Safadi,Rabatdi,Safadi
+2774,delete,ìrànwọ́,,ìrànwọ́
+2774,replace,(UNRWA),(UNNPA),(UNRWA)
+2775,replace,Deschamps,DesCHAMP,Deschampṣ
+2777,replace,"Scolari, Fabio Capello,","Sally, Fávio̩ Colloo,","Scolari, Fabio Capello,"
+2777,replace,Pellegrini,Pirrii,Pellegrini
+2777,replace,Villas Boas,Bolas,Villas Boas
+2778,replace,EFF,feller,EFF
+2778,replace,VPN,Putin,VPN
+2780,replace,"Tamiflu,","Tamifo,","Tamiflu,"
+2782,replace,tálága,tàgálẹ̀,tálága
+2784,replace,àkóso ikọ̀,àkóso̩kó̩,àkóso ikọ̀
+2788,replace,Bleus,Îles,Bleus
+2789,replace,ìdá-kékééké-nǹkan-tí-ó-ṣù-pọ̀ tí ó ń ṣàkóbá etí ọmọ-ìka wa tí a bá ṣe,ìdà-kekèèké-nǹkan,ìdá-kékèèké-nǹkan-tí-ó-ṣú-pọ̀ tí ó ń ṣàkóbá etí ọmọ-ìkà wa tí a bá ṣe
+2804,replace,VPN,WiFi,VPN
+2808,replace,kẹ́míkà,kẹ́ńyà,kẹ́mikà
+2813,replace,àwọn ọ̀nà,à,àwọn ọ̀nà
+2819,replace,gbogbonìṣe,gbogbonése,gbogboniṣẹ́
+2825,replace,(AFCON),(AFprep),(AFCON)
+2828,replace,Tinú,Tẹnu,Tinu
+2828,delete,rẹ̀ ní àwọn ilé,,rẹ̀ ní àwọn ilé
+2839,delete,kẹyìn fún ìdíje ife,,kẹ́yìn fún ìdíje ìfẹ̀
+2840,replace,(Wednessday),(WANAN day),(Wednessday)
+2842,replace,Svitolina,Svetolina,Svitolina
+2844,replace,BG:,BÍG:,BG:
+2846,replace,"ṣúyọ,","sòyò,","súyọ,"
+2854,replace,NIBUCAA,NIBCAA,NIBUCAA
+2855,replace,(AIM),(AIR),(AIM)
+2861,replace,onídìrí?,onídarí?,ònídirí?
+2862,replace,kòrónà,kóra,kọ̀rọ̀nà
+2863,replace,"Nsofor,","Nvobod,","Nsofor,"
+2863,replace,Attahiru,Atttiriu,Attahiru
+2863,replace,"Burhan Karabult,","Burhankarasut,","Burhan Karabult,"
+2863,replace,partner,pay,partner
+2863,replace,Industries,Congress,Industries
+2863,replace,"Momoh,","Mò̩gó̩h,","Momoh,"
+2863,replace,Electricity Regulatory,Oility Restory,Electricity Regulatory
+2863,replace,Ustashi,Usashi,Ustashi
+2863,replace,Kalarawi.,Kaláwàyí.,Kaláràwí.
+2865,replace,kọ̀mpúta,bùtúbà,kọ̀ḿpútà
+2866,replace,"Neymar,","NRonaldo,","Neymar,"
+2866,replace,Edinson,Edson,Edinson
+2870,replace,Adaríkùnrin,Àdàkùnrin,Adáríkùnrin
+2870,replace,Adaríbìnrin,Adarìnbìnrin,Adáríbìnrin
+2872,replace,Bensouda,Bensoua,Bensouda
+2875,delete,àlàáfíà.,,àlàáfíà.
+2880,replace,AFCON,AFCAN,AFCON
+2885,replace,(VPN),(VIA),(VPN)
+2886,replace,Meunier,Mejnier,Meunier
+2886,replace,Batshuayi,BaTHUayi,Batshuayi
+2890,replace,Timipre,Tíbi Pre,Timipre
+2890,replace,Bayelsa,Bayela,Bayelsa
+2891,replace,BG:,GB:,BG:
+2902,replace,"Nìàjíríà,","Nàíjíríà,","Níajíríà,"
+2904,replace,"Somali,","Sò̩mo̩,","Somali,"
+2926,replace,Ṣùgbọ́,Sígbó,Ṣùgbọ́
+2926,replace,ajẹmọ́-ààbò,ajámọ̀-ààbò,ajẹmọ́-ààbò
+2929,replace,Bayelsa,Bayela,Bayelsa
+2930,replace,ìfẹsẹ̀wọsẹ̀,ìfẹsẹ̀wọnsẹ̀,ìfẹsẹ̀wọsẹ̀
+2933,replace,Monaco,Monica,Monaco
+2939,replace,ìdá-kékééké-nǹkan-tí-ó-ṣù-pọ̀,ìdá-kẹ̀kẹ̀kẹ̀-nǹkan-tí-ó-ṣù-pọ̀,ìdá-kékèèké-nǹkan-tí-ó-sú-pọ̀
+2940,replace,gbìyàjú,gbìyànjú,gbìyàjú
+2940,replace,IAAF,Isaac,IAAF
+2944,replace,Tamiflu,Tamifù,Tamiflu
+2945,replace,Ẹ̀ẹ́dẹ́gbẹ̀ta,Ẹ̀dẹ́gbẹ̀ta,Ẹ̀ẹ́dẹ́gbẹ̀ta
+2947,replace,C-130H,C-13H,C-130H
+2948,replace,múwa,mọ̀wà,múwa
+2949,replace,ìkọ́ṣẹ́mọṣẹ́,ìkòsọ́mẹsẹ̀,ìkọ̀sẹ̀mọṣẹ́
+2950,replace,Bayelsa,Bayela,Bayelsa
+2952,replace,Bayelsa.,Bayela.,Bayelsa.
+2961,replace,ìfẹ̀rílàdí,ìfetílàdí,ìfẹ́rílàdi
+2964,replace,Bafana Bafana,Bakari Bakari,Bafana Bafana
+2967,replace,ṣièrè,ṣìrẹrẹ,ṣíèrè
+2973,replace,Berhalter,Berhár,Berhalter
+2978,replace,"INEC,","IPEC,","INEC,"
+2979,replace,"Taliban, Qari Yousuf","Tahiti, Hiri Yousef","Taliban, Qari Yousuf"
+2980,replace,King-David,King-Mitchell,King-David
+2980,replace,WACS,WCS,WACS
+2982,replace,laṣiwèré,lásárwèrè,làṣiwèrè
+2990,replace,Flying,Magnetic,Flying
+2992,replace,Se̩kitáríàtì,Sụ́tíríàti,Sekítaríàti
+2995,replace,ìtọ́kasí,ìtòsíkọ́sì,ìtọ́kasí
+2999,replace,kọ́sọ́,kora,kóso
+3005,replace,ìpawówọlé,ìpawọ́lẹ̀,ìpawówọlé
+3009,replace,Adérónkẹ́,Adéǹṣe,Adéròńké
+3013,replace,"Súnńdè,","Sunnda,","Sunnde,"
+3018,replace,kòrónà,corona,kọ̀rọ̀ná
+3030,replace,ìfanikalẹ̀,ìfàkàlẹ̀,ìfaníkalẹ̀
+3030,replace,jákè-jádò,jákè̩-já̩de̩,jákè-jádò
+3032,replace,(87),(85),(87)
+3033,replace,agègbè kékèké wọ̀nyí nígbà tí ẹ bá ń lájọṣe pẹ̀lú àwọn ènìyàn tí wọ́n ń gbé ní ìkọ́gun òṣì?,àgbègbè kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́kẹ́k,agègbè kékèké wọ̀nyí nígbà tí ẹ bá ń lájọṣe pẹ̀lú àwọn ènìyàn tí wọ́n ń gbé ní ìkógun òsì?
+3038,replace,ibi-ìtọkọ̀-papọ̀,ibi-ìtọ́kọ-pọ̀pọ̀,ibi-itọ́kọ̀-papọ̀
+3050,replace,"ìdá-kékééké-nǹkan-tí-ó-ṣù-pọ̀ wọ̀nyẹn, nípa ibi tí wọ́n wà lórí",ìdà-kekèèké-nǹkan-tí-ó,"ìdá-kékèèké-nǹkan-tí-ó-ṣú-pọ̀ wọ̀nyẹn, nípa ibi tí wọ́n wà lórí"
+3057,replace,s'ínúu,s'ínú,s'inúu
+3061,replace,faga,fàgbà,faga
+3066,replace,Abacha,Abache,Abacha
+3069,replace,"preceding entry,","cčeting fínkù,","preceding entry,"
+3071,replace,really was quite,verywon wá kiri,really was quite
+3089,replace,11.15,15.,11.15
+3089,replace,11.54,13.54,11.54
+3091,replace,Tamiflu,Tamifù,Tamiflu
+3107,replace,díìskì,díìkì,diiski
+3109,replace,"Hiddink,","Hidduk,","Hiddink,"
+3116,replace,Kubwa,Kùbà,Kubwa
+3116,replace,Dutse.,Dutsi.,Dutse.
+3117,replace,dice,díye,dice
+3120,replace,ìmọ̀ọ́ṣe tó yátọ̀.,ì,ìmọ̀ọ́ṣẹ̀ tó yàtọ̀.
+3130,replace,(190),(110),(190)
+3131,replace,BG:,BÍG:,BG:
+3133,replace,gidgidi,gidigidi,gidgidi
+3133,replace,kòrónà,kóra,kọ̀róná
+3141,replace,Bafana:,B Faná:,Bafana:
+3144,replace,yásẹ̀.,yẹsẹ̀.,yaṣe.
+3154,replace,àmútọ̀runwa,amọ̀tọ́rùnwá,àmútọ̀runwá
+3159,replace,oníbàráà,oníbàáràà,oníbáràa
+3159,replace,oníbàráà,onírábàá,oníbàràa
+3171,replace,Olapade,Ọlọ́pàdé,Ọlápàdé
+3171,replace,foods,glucos,foods
+3185,replace,ìjàmbá,ìjàm̀,ìjàmba
+3188,replace,COIVD-19.,COÍCTOR-19.,COIVD-19.
+3191,replace,míllíọ́nù,mílíọ̀nù,milliọ̀nu
+3195,replace,ìfifúnni,ìfúfúnni,ìfifúnní
+3195,replace,AFCON,AFCAN,AFCON
+3201,replace,Moi,Moro,Moi
+3203,replace,tẹnpẹlẹ,tẹpẹlẹ,téńpele
+3203,replace,UTME,UTMER,UTME
+3204,replace,Hatami,Hátákì,Hatami
+3204,replace,pàdánù ọ́ọ̀dúnrún bílíọ́nù,pàdán,pàdánù ọ̀ọ́dúnrún bilíọ̀nù
+3206,replace,ìfọmọlúàbíṣe,ìfòmọlúlùàbíṣẹ́,ìfọ̀mọlùàbìsẹ́
+3206,replace,aṣòrokọlù,asọ̀kọ̀lù,asọ̀rọ̀kọlu
+3206,replace,lẹ́yẹòsọkà,lẹ́yẹsókà,lèyẹọ̀ṣọ̀ka
+3206,delete,àgbáṣeré.,,agbáṣeré.
+3213,replace,gbogboògbò,gbogbogbò,gbogboògbò
+3216,replace,kòrónà,kóńpà,kọ̀rọ̀ná
+3221,replace,ìtìranya,ìtajíra,ìtiranya
+3221,replace,juwọọ́lẹ̀.,jùwọ̀lẹ̀.,jùwoolè.
+3223,replace,"Màdáámú...màdáámú,","Madaàmù...mọdààmú,","Mádààmú...mádààmú,"
+3229,replace,10:40am,Octoberam,10:40am
+3229,replace,Korona,Kọ́ńtà,Kóroná
+3230,replace,“Ìyípòdà,"""Ìyípadà",“Ìyípòdà
+3230,replace,odidin,ọ̀dọ́dín,odidín
+3232,replace,Abidjan,Abikej,Abidjan
+3232,replace,fún Europe,fú,fún Europe
+3233,replace,kòrónà,kóńdú,kọ̀rọ̀ná
+3235,replace,BG:,GB:,BG:
+3242,replace,gbígbánìyàn,gbígbànníyàn,gbígbàniyàn
+3244,replace,"Tamiflu,","Tamifù,","Tamiflu,"
+3245,replace,"Màdáámú...màdáámú...,","Màdààmú...mọdààmú...,","Mádààmú...mádààmú...,"
+3248,replace,Atẹríbọlẹ̀ẹ́,Àtẹlifóòro,Ateribolẹ̀ẹ
+3249,replace,"Diffa,","Dida,","Diffa,"
+3261,replace,kẹ́míkà,kẹ́ńyà,kèmiká
+3262,replace,MTN,MOTS,MTN
+3264,replace,fúntùnúns̩e,fúngunúnṣe,fúntúnunse
+3268,replace,ìkápáa,ìkàápàá,ìkápáà
+3277,replace,panilẹ́rìn,paniléréni,panilẹ́rin
+3281,replace,UV,súbùn Ùpù,UV
+3281,replace,òdiwọ̀n-ìbìlù,òdìwọ̀n-ìbẹ̀lú,òdìwọ̀n-ìbìlù
+3285,replace,BG:,GB:,BG:
+3293,replace,Tamiflu.,Tamifúl.,Tamiflu.
+3296,replace,Chikwe Ihekweazu,Chiwe Ihkekăazu,Chikwe Ihekweazu
+3301,replace,ọ̀rẹ́dénú,ọ̀rẹ́dànù,ọ̀rẹdénù
+3308,replace,lásíkò 50-sí-60,lásìkò-sí 60,lásìkò 50-sí-60
+3316,replace,MUHAMMADU,MUHALADIN,MUHAMMADU
+3317,replace,"(MRI),","( RF),","(MRI),"
+3318,replace,‘Clasico’,(Casico',‘Clasico’
+3318,replace,Barca,Barcelona,Barca
+3323,replace,kòrónà,kóńgá,kọ̀roná
+3324,replace,"Màdáámú,","mọ̀dààmú,","Mádààmú,"
+3327,replace,"FRSC,","FREM,","FRSC,"
