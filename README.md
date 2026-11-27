@@ -51,7 +51,7 @@ Or open `evaluate.ipynb`, which runs the same code step by step with its outputs
 | `B3` | B2 data + full Bible |
 | `A` | B3 data, with Igbo cross-lingual warm-up before Phase 1 |
 | `C` | B3 data, without Phase 1 |
-| `mT5` | `Davlan/mT5_base_yoruba_adr`, greedy decoding, maximum length 256 |
+| `D` | B3 data, Igbo cross-lingual then Phase 1 |
 
 ## How the scoring works
 
@@ -79,37 +79,11 @@ Running `python evaluate.py` gives:
 | B3 | 0.0424 | 0.1583 | 0.0997 | 0.1647 | 0.6678 | 0.8338 |
 | A | **0.0410** | 0.1537 | 0.0956 | 0.1591 | 0.6760 | 0.8397 |
 | C | 0.0418 | 0.1565 | 0.0973 | 0.1622 | 0.6717 | 0.8365 |
-| mT5 (greedy) | 0.0462 | **0.1423** | **0.0796** | **0.1371** | **0.7042** | **0.8542** |
-
-**Data versus architecture.** Adding training data (B0 → B3) lowers DER by 4.03 points. The three configurations trained on the full data (A, B3, C) span 0.41 points. The ratio is 9.7×.
-
-**Base-letter preservation**, checked against the undiacritized input:
-
-| System | Lines unchanged | Lines with words changed | Words altered | Non-Yorùbá marks |
-|---|---|---|---|---|
-| B0, B1, B2, B3, A, C (each) | 3,330 / 3,330 | 0 | 0 (0.00%) | 0 |
-| mT5 | 1,954 / 3,330 | 826 | 1,311 of 76,122 (1.72%) | 21 |
-
-Token classification can only add marks to characters already present, so the six configurations never change a letter. `results/mt5_changed_words.csv` lists every span where mT5 changed a word, next to the reference and Configuration A's output.
-
-## Efficiency (`efficiency.ipynb`)
-
-The GPU notebook covers the truncation check, windowed inference for all systems, parameter counts (277,457,670 for AfroXLMR and 582,401,280 for mT5), and speed and memory against sentence length.
-
-![Inference time and working memory against sentence length](results/length_scaling.png)
-
-On an NVIDIA A100-SXM4-40GB, with batch size 1 and forty sentences per length group:
-
-| Length (characters) | Ours (s/sentence) | mT5 (s/sentence) | Ratio | mT5 decoder passes | Ours peak MB | mT5 peak MB |
-|---|---|---|---|---|---|---|
-| < 50 | 0.0096 | 0.500 | 52× | 23.3 | 1.0 | 5.6 |
-| 50–100 | 0.0099 | 0.987 | 100× | 46.7 | 1.9 | 8.2 |
-| 100–200 | 0.0101 | 1.932 | 192× | 92.3 | 4.4 | 13.3 |
-| 200+ | 0.0104 | 3.266 | 313× | 156.3 | 6.7 | 20.6 |
+| D | 0.0419 | 0.1572 | 0.0981 | 0.1633 | 0.6702 | 0.8368 |
 
 **Full test set timings.** The paper's full-test timings (ours 29.6 s at batch size 1 in FP32 and 5.0 s at batch size 16 in FP16; mT5 4,727.4 s and 1,361.7 s in the same settings) were measured together in a **separate session on the same GPU model**. They give the 160× and 272× speed-ups. `efficiency.ipynb` re-times our model at 30.9 s and 4.7 s. Its mT5 full-test runs (about 79 and 23 minutes) are included but switched off by default. All timings use single-window inference.
 
-**Checkpoints.** Part B of the notebook loads the six configurations from the Hugging Face repositories `Jehohshua/YAD-AfroXLMR-{A,B0,B1,B2,B3,C}`. These are **not yet publicly released**; they will be made public after the paper is published. Until then, Part B runs only for an account with access. The saved outputs record the run that produced the paper's numbers. Part A (the truncation check) needs only the public `Davlan/afro-xlmr-base` tokenizer.
+**Checkpoints.** Part B of the notebook loads the six configurations from the Hugging Face repositories `Jehohshua/YAD-AfroXLMR-{A,B0,B1,B2,B3,C}`. These are public in the YAD-AfroXLMR collection https://huggingface.co/collections/Jehohshua/yad-afroxlmr, Until then, Part B runs only for an account with access. The saved outputs record the run that produced the paper's numbers. Part A (the truncation check) needs only the public `Davlan/afro-xlmr-base` tokenizer.
 
 ## Notes on the data
 
@@ -147,4 +121,4 @@ If you use the test set, please also cite YAD and MENYO-20k:
 
 ## Contact
 
-Joshua Ayoola, University of Johannesburg. Questions and issues are welcome through GitHub Issues.
+Joshua Ayoola, University of Johannesburg. 
